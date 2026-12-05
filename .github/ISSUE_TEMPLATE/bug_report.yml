@@ -1,0 +1,47 @@
+name: Bug report
+description: Something in pdf2kdp converted, checked, or packaged the wrong way
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Reports in English or Portuguese are welcome.
+        Relatos em português ou inglês são bem-vindos.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What pdf2kdp did, including the command you ran.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: pdf2kdp version
+      description: Output of `pdf2kdp --version`.
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+      placeholder: "3.12"
+  - type: textarea
+    id: pdf
+    attributes:
+      label: About the PDF
+      description: Page count, language, and whether the text is selectable or a scan. Do not attach private books.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Output
+      description: Command output, or epubcheck messages if you ran `pdf2kdp check`.
+      render: text
