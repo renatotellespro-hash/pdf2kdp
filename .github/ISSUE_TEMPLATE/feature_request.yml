@@ -1,0 +1,29 @@
+name: Feature request
+description: Suggest an improvement to conversion, the KDP cover, or the CLI
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Requests in English or Portuguese are welcome.
+        Pedidos em português ou inglês são bem-vindos.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is hard or missing when you prepare a book for KDP?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What should pdf2kdp do instead?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: Other approaches you considered.
